@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176314576315",
+    "project_id": "rakshaai-924fe",
+    "storage_bucket": "rakshaai-924fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176314576315:android:c671d00d7b9bb9bc73689e",
+        "android_client_info": {
+          "package_name": "com.example.women_safety_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9ERw-ckJadmIkRzjOuiONrXiPy0q73s4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
