@@ -1,17 +1,22 @@
-# women_safety_app
+# RakshaAI
 
-A new Flutter project.
+RakshaAI is a Flutter-based women safety application that provides:
 
-## Getting Started
+- SOS Emergency Alert
+- Live Guardian Tracking
+- Safe Route Navigation
+- Fake Call Feature
+- Gemini AI Assistant
+- Google Maps Integration
 
-This project is a starting point for a Flutter application.
+## Tech Stack
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter
+- Firebase
+- Firestore
+- Google Maps
+- Gemini AI
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Developer
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Aditya Rana
